@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, welcome
 
-<!--
-**ethankls/ethankls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Ethan, a Maths & Computer Science student at the University of Bristol. I like understanding how computers work and exploring what we can make with them.
 
-Here are some ideas to get you started:
+My work sits across systems engineering and creative computing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Engineering
+
+I'm learning C++ and exploring compute infrastructure, performance, and compute as a commodity.
+
+- **[minitims](https://github.com/ethankls/minitims)** — a small Python library for rolling statistics on streaming data.
+- **[fast-simulator](https://github.com/ethankls/fast-simulator)** — a pilot aptitude practice simulator, built while I was pursuing aviation.
+
+## Qilin
+
+[Qilin](https://byqilin.studio) is my space for creative computing: interactive tools, alternative interfaces, and experiments with code, visuals, and physical materials.
+
+I'm interested in making software you can experience through movement, light, sound, and interaction. Currently exploring ideas for installations and physical interfaces.
+
+[Explore Qilin ↗](https://byqilin.studio)
+
+## Elsewhere
+
+Founding committee at Bristol Algorithms Society. I've also worked on document processing at Spark Travel and conversation auditing at VectaBass.
+
+[LinkedIn](https://www.linkedin.com/in/ethanks/) · [Qilin](https://byqilin.studio)
